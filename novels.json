@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "ข้าเติบโตมาในสุสานหมื่นศาสตรา",
+    "author": "",
+    "genre": "กำลังภายใน / แฟนตาซี",
+    "cover": "images/novel_01.png",
+    "synopsisFile": "texts/novel_01.txt"
+  },
+  {
+    "id": 2,
+    "title": "เส้นทางเซียนเริ่มต้นจากในหอโอสถ",
+    "author": "",
+    "genre": "กำลังภายใน / เทพเซียน",
+    "cover": "images/novel_02.png",
+    "synopsisFile": "texts/novel_02.txt"
+  },
+  {
+    "id": 3,
+    "title": "สิบสองปีไร้วาจา เขยเทพเหนือปฐพี",
+    "author": "",
+    "genre": "แฟนตาซี / ยุคปัจจุบัน",
+    "cover": "images/novel_03.png",
+    "synopsisFile": "texts/novel_03.txt"
+  },
+  {
+    "id": 4,
+    "title": "การฝึกตนของข้าคือการนอนหลับ",
+    "author": "",
+    "genre": "กำลังภายใน / เทพเซียน",
+    "cover": "images/novel_04.png",
+    "synopsisFile": "texts/novel_04.txt"
+  },
+  {
+    "id": 5,
+    "title": "ยอดศิษย์สายหื่น ปราบอันธพาล พิชิตฮาเร็ม",
+    "author": "",
+    "genre": "นิยายกำลังภายใน / ศึกตระกูล / ฮาเร็ม / คอมเมดี้",
+    "cover": "images/novel_05.png",
+    "synopsisFile": "texts/novel_05.txt"
+  },
+  {
+    "id": 6,
+    "title": "ระบบเทพสังหาร ยิ่งฆ่ายิ่งไร้เทียมทาน",
+    "author": "",
+    "genre": "กำลังภายใน / ระบบ",
+    "cover": "images/novel_06.png",
+    "synopsisFile": "texts/novel_06.txt"
+  },
+  {
+    "id": 7,
+    "title": "อสูรพลิกฟ้า (异世灵武天下)",
+    "author": "禹枫 (Yu Feng)",
+    "genre": "กำลังภายใน / แฟนตาซี",
+    "cover": "images/novel_07.png",
+    "synopsisFile": "texts/novel_07.txt"
+  },
+  {
+    "id": 8,
+    "title": "คัมภีร์วิถีเซียน (凡人修仙传)",
+    "author": "",
+    "genre": "กำลังภายใน / เทพเซียน",
+    "cover": "images/novel_08.png",
+    "synopsisFile": "texts/novel_08.txt"
+  },
+  {
+    "id": 9,
+    "title": "ธุลีเหนือสวรรค์ (尘上天) ภาค: ตะกอนใต้เงาศิลาคราม",
+    "author": "หวงตี้ปิ้ง",
+    "genre": "กำลังภายใน / เทพเซียน",
+    "cover": "images/novel_09.png",
+    "synopsisFile": "texts/novel_09.txt"
+  },
+  {
+    "id": 10,
+    "title": "ฝืนลิขิตฟ้า ท้าชะตาเซียน",
+    "author": "นักเขียนตกงาน",
+    "genre": "กำลังภายใน / เทพเซียน",
+    "cover": "images/novel_10.png",
+    "synopsisFile": "texts/novel_10.txt"
+  }
+]
